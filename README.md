@@ -225,3 +225,10 @@ This project demonstrates a complete embedded system for:
 - remote alerting using GSM  
 
 It is suitable for **arsenic filtration systems**, **water purification setups**, and **environmental monitoring applications**.
+
+## Wiring Diagram
+![Wiring Diagram](images/wiring_diagram.jpg)
+
+## Prototype Pictures
+![Prototype Pic 1](images/prototype1.jpg)
+![Prototype Pic 1](images/prototype2.jpg)
